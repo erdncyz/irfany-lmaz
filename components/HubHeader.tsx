@@ -23,7 +23,7 @@ export const HubHeader: React.FC = () => {
         <div className="flex items-center justify-center space-x-3">
           <div className="h-px w-6 bg-zinc-800" />
           <span className="text-[#1DB954] font-semibold tracking-[0.25em] uppercase text-[10px] md:text-xs">
-            Müzisyen & Besteci
+            Halk Müziği Besteci ve İcracısı & Öğretmen
           </span>
           <div className="h-px w-6 bg-zinc-800" />
         </div>
